@@ -1,0 +1,18 @@
+{
+  "name": "packed",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node app.js",
+    "build": "webpack" 
+  },
+  "author": "luis5",
+  "license": "ISC",
+  "dependencies": {
+    "expr-eval": "^2.0.2",
+    "webpack": "^5.101.3",
+    "webpack-cli": "^6.0.1"
+  }
+}

@@ -1,0 +1,108 @@
+body {
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f0f0f0;
+}
+
+.container {
+    text-align: center;
+}
+
+.river-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 800px;
+    height: 250px;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.bank {
+    width: 250px;
+    height: 100%;
+    background-color: #584126;
+    border: 5px solid #3d2c1c;
+    color: white;
+    padding: 10px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.people-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    justify-content: center;
+    margin-top: auto;
+}
+
+.person {
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    border: 2px solid white;
+}
+
+.missionary {
+    background-color: #4CAF50; /* Blue */
+}
+
+.cannibal {
+    background-color: #F44336; /* Red */
+}
+
+.river {
+    width: 300px;
+    height: 100%;
+    background-color: #3498db;
+    position: relative;
+    overflow: hidden;
+}
+
+#boat {
+    width: 80px;
+    height: 50px;
+    background-color: #8B4513;
+    border: 3px solid #632d0c;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    transition: left 1s ease-in-out;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+#boat.left {
+    left: 20px;
+}
+
+#boat.right {
+    left: calc(100% - 100px);
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.controls button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.step-info {
+    font-size: 18px;
+    font-weight: bold;
+}
